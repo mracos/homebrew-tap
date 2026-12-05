@@ -1,7 +1,7 @@
 class AnarlogCli < Formula
   desc "CLI and local MCP server for Anarlog meeting notes"
   homepage "https://github.com/fastrepl/anarlog"
-  version "1.4.34"
+  version "2.0.7"
   license "MIT"
 
   # Upstream ships no standalone CLI build yet; the signed `anarlog-cli` sidecar
@@ -11,12 +11,12 @@ class AnarlogCli < Formula
   if Hardware::CPU.arm?
     url "https://github.com/fastrepl/anarlog/releases/download/desktop_v#{version}/anarlog-macos-aarch64.dmg",
         using: :nounzip
-    sha256 "9ddfbdc9388d17239804f877f4deb86bd7f0fc93fba34baba02fdec716ce851c"
+    sha256 "629c384d7783a80d53b27beb3b10b561c230c5c4074741348cf428dbada7eaf4"
   end
   if Hardware::CPU.intel?
     url "https://github.com/fastrepl/anarlog/releases/download/desktop_v#{version}/anarlog-macos-x86_64.dmg",
         using: :nounzip
-    sha256 "fe63ea0848bf1172ea033c532b93e119b96d38d9549e34c7b152a7422f251fa5"
+    sha256 "4d0f03caa0540f4b68d72c6f3c9ec0b122fad7e1a279ba7fe2078752cdc4d3c9"
   end
 
   livecheck do
