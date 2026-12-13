@@ -1,6 +1,6 @@
 cask "determinate-nix" do
-  version "3.24.5"
-  sha256 "77baae9ff4aba160439b2d45c935adca9c50d5fcdd847602fa9cebeb90ea2321"
+  version "3.25.0"
+  sha256 "275c0a23ecad306d7a27628c6668b9470d6db1d22220180d1b39cbfb0d8231ab"
 
   url "https://github.com/DeterminateSystems/nix-installer/releases/download/v#{version}/nix-installer-aarch64-darwin"
   name "Determinate Nix"
