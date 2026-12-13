@@ -1,6 +1,6 @@
 cask "toastty" do
-  version "0.10.1"
-  sha256 "df8630d22677e6f4979fd57e6c01188d4294613d5598c2de58ffc3f5e94f1853"
+  version "0.10.2"
+  sha256 "8d53c1be186a9d2265d36667a65478ae300acdf4a865f23ae6bf41ac0408606b"
 
   url "https://github.com/figelwump/toastty/releases/download/v#{version}/Toastty-#{version}.dmg"
   name "Toastty"
