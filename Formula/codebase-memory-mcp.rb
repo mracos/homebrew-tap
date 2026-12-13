@@ -1,7 +1,7 @@
 class CodebaseMemoryMcp < Formula
   desc "Code intelligence MCP server that indexes codebases into a knowledge graph"
   homepage "https://deusdata.github.io/codebase-memory-mcp/"
-  version "0.12.1"
+  version "0.13.0"
   license "MIT"
 
   livecheck do
@@ -12,24 +12,24 @@ class CodebaseMemoryMcp < Formula
   on_macos do
     on_arm do
       url "https://github.com/DeusData/codebase-memory-mcp/releases/download/v#{version}/codebase-memory-mcp-darwin-arm64.tar.gz"
-      sha256 "9bfcbe38414b47969a3e1d1c1999f5357409387c86fa3d24221b5458267660d2"
+      sha256 "c4ec889c02b6d002173090ac12edd4e4070186b09375650bdf42336be63093ba"
     end
 
     on_intel do
       url "https://github.com/DeusData/codebase-memory-mcp/releases/download/v#{version}/codebase-memory-mcp-darwin-amd64.tar.gz"
-      sha256 "ca6e64397a8ae80cec898a8205a6aa16750ac798acc05a0c3ed983837944a581"
+      sha256 "b09ecd25a5c48c2488372cb499ede085375eb3fd5832b6eb4560051234eab2ca"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/DeusData/codebase-memory-mcp/releases/download/v#{version}/codebase-memory-mcp-linux-arm64.tar.gz"
-      sha256 "8575f126092660b93b170bdc2e06f3ef2dd28d3cc49ad6d0895dc3e4767219cd"
+      sha256 "22343bfbdb9736aee4ea86d210c0340109ac342f8dafc9ef7339be4d0a18393a"
     end
 
     on_intel do
       url "https://github.com/DeusData/codebase-memory-mcp/releases/download/v#{version}/codebase-memory-mcp-linux-amd64.tar.gz"
-      sha256 "8453015145f072c1b9b019cbdd02cea8cc6f18cc5e116036dd20992631c638c7"
+      sha256 "599b1acb8330842e7a696265e33fbf00b9a251a52feb7e95fbb8fc84c9d20b89"
     end
   end
 
