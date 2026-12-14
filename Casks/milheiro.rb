@@ -9,7 +9,7 @@ cask "milheiro" do
   desc "Safari extension comparing LATAM flight prices in miles vs cash"
   homepage "https://github.com/mracos/milheiro"
 
-  depends_on macos: :big_sur
+  depends_on :macos
 
   app "Milheiro.app"
 
