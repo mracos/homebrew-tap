@@ -1,3 +1,5 @@
+# frozen_string_literal: true
+
 cask "milheiro" do
   version :latest
   sha256 :no_check
@@ -12,13 +14,12 @@ cask "milheiro" do
   app "Milheiro.app"
 
   caveats <<~EOS
-    Safari extension, adhoc-signed. To finish:
+    Safari extension, signed with a Developer ID and notarized. To finish:
 
-      1. Open Milheiro.app once, that is what registers the extension. macOS
-         blocks the first launch: allow it in System Settings > Privacy &
-         Security > "Open Anyway".
-      2. Turn on Safari > Settings > Developer > "Allow unsigned extensions".
-         Without it Safari hides the extension, and it resets on every relaunch.
-      3. Enable Milheiro in Safari > Settings > Extensions.
+      1. Open Milheiro.app once, that is what registers the extension.
+      2. Enable Milheiro in Safari > Settings > Extensions.
+
+    Safari 18.4 or later lists it as is; older Safari also needs Safari >
+    Settings > Developer > "Allow unsigned extensions".
   EOS
 end
