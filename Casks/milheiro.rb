@@ -13,13 +13,4 @@ cask "milheiro" do
 
   app "Milheiro.app"
 
-  caveats <<~EOS
-    Safari extension, signed with a Developer ID and notarized. To finish:
-
-      1. Open Milheiro.app once, that is what registers the extension.
-      2. Enable Milheiro in Safari > Settings > Extensions.
-
-    Safari 18.4 or later lists it as is; older Safari also needs Safari >
-    Settings > Developer > "Allow unsigned extensions".
-  EOS
 end
