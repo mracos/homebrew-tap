@@ -12,5 +12,4 @@ cask "milheiro" do
   depends_on :macos
 
   app "Milheiro.app"
-
 end
