@@ -1,6 +1,6 @@
 cask "aseprite-trial" do
-  version "1.3.18.6"
-  sha256 "7318dc843e0469e3a703771dbdb17371e2cb8366a3512783a46bf27746347f44"
+  version "1.3.18.7"
+  sha256 "17ad34b1f5813b82cdef5a6865cea2bbb975c4f9df8ed06e97636951dc2a85af"
 
   url "https://www.aseprite.org/downloads/trial/v#{version}/Aseprite-v#{version}-trial-macOS.dmg"
   name "Aseprite Trial"
