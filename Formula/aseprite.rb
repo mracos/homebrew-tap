@@ -3,9 +3,9 @@ class Aseprite < Formula
   homepage "https://github.com/aseprite/aseprite"
   # Aseprite has mismatched tag/asset versions, e.g. tag v1.3.16 -> Aseprite-v1.3.16.1-Source.zip.
   # Version is stored as "tag,asset" so both halves can drive the download URL.
-  url "https://github.com/aseprite/aseprite/releases/download/v1.3.18.6/Aseprite-v1.3.18.6-Source.zip"
-  version "1.3.18.6,1.3.18.6"
-  sha256 "fa9dd07a0c2a5ec91a4166333296bbb9e5c237933b59875d0cfee849d2358306"
+  url "https://github.com/aseprite/aseprite/releases/download/v1.3.18.7/Aseprite-v1.3.18.7-Source.zip"
+  version "1.3.18.7,1.3.18.7"
+  sha256 "51942914c0d714a840e9e4c69a88e5455b83c15c32005f811263773fda620618"
   license :cannot_represent
   head "https://github.com/aseprite/aseprite.git", branch: "main"
 
